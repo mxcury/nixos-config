@@ -8,7 +8,7 @@
     }:
     {
       imports = [
-        inputs.nvf.homeManagerModules.default
+        inputs.nvf.homeModules.default
       ];
 
       xdg.configFile."nvim/lua/matugen-template.lua".source = ./matugen-template.lua;
