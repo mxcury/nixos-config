@@ -25,7 +25,7 @@
         inherit pkgs;
         settings = {
           spawn-at-startup = [
-            (lib.getExe self'.packages.noctalia-wrapped)
+            (lib.getExe self'.packages.noctalia)
           ];
 
           #environment."LIBGL_ALWAYS_SOFTWARE" = "1";

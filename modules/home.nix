@@ -33,6 +33,7 @@
           };
 
           imports = [
+            self.homeModules.noctalia
             self.homeModules.brave
             self.homeModules.alacritty
             self.homeModules.git
@@ -47,6 +48,7 @@
             self.homeModules.fastfetch
             self.homeModules.spotify-player
             self.homeModules.ripgrep
+            self.homeModules.talos
           ];
 
           home.packages = with pkgs; [
