@@ -6,10 +6,9 @@
     wrapper-modules.url = "github:BirdeeHub/nix-wrapper-modules";
 
     home-manager.url = "github:nix-community/home-manager/master";
-    home-manager.inputs.nixpkgs.follows = "nixpkgs";
+    home-manager.inputs.nixpkgs.follows = "nixpkgs"; 
 
-    nvf.url = "github:NotAShelf/nvf";
-    nvf.inputs.nixpkgs.follows = "nixpkgs";
+    ttt.url = "github:eugenioenko/ttt";
 
     yazi-plugins.url = "github:yazi-rs/plugins";
     yazi-plugins.flake = false;
