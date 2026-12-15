@@ -2,7 +2,6 @@
   flake.nixosModules.common = { pkgs, lib, ... }: {
     imports = [
       self.nixosModules.greetd
-      self.nixosModules.displaylink
       self.nixosModules.homeManagerSetup
       self.nixosModules.steam
     ];
