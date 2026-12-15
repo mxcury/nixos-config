@@ -37,7 +37,7 @@
             self.homeModules.brave
             self.homeModules.alacritty
             self.homeModules.git
-            self.homeModules.nvf
+            self.homeModules.ttt
             self.homeModules.zsh
             self.homeModules.lazygit
             self.homeModules.btop

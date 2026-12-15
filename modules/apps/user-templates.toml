@@ -1,5 +1,0 @@
-[config]
-
-[templates.ttt]
-input_path = "~/.config/noctalia/templates/ttt.json"
-output_path = "~/.config/ttt/themes/noctalia.json"

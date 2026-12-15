@@ -83,11 +83,6 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 [shell]
 font_family = "JetBrainsMono Nerd Font Propo"
 
-[templates.nvim-base16]
-input_path = "~/.config/nvim/lua/matugen-template.lua"
-output_path = "~/.config/nvim/lua/matugen.lua"
-post_hook = "pkill -SIGUSR1 nvim"
-
 [theme]
 mode = "dark"
 source = "wallpaper"
@@ -96,11 +91,10 @@ wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "alacritty" ]
-  
-    [theme.templates.user.nvim]
-    input_path  = "$XDG_CONFIG_HOME/noctalia/templates/nvim.lua"
-    output_path = "$XDG_CONFIG_HOME/nvim/lua/matugen.lua"
-    post_hook   = "pkill -USR1 -x nvim || true"
+
+    [theme.templates.user.ttt]
+    input_path  = "$XDG_CONFIG_HOME/noctalia/templates/ttt.json"
+    output_path = "$XDG_CONFIG_HOME/ttt/themes/noctalia.json"
 
 [wallpaper]
 directory = "/home/dev/Pictures/Wallpapers"

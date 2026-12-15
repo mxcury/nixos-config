@@ -1,0 +1,49 @@
+{
+  "default": {
+    "fg": "{{colors.on_surface.default.hex}}",
+    "bg": "{{colors.surface.default.hex}}"
+  },
+  "success": {
+    "fg": "{{colors.tertiary.default.hex}}"
+  },
+  "danger": {
+    "fg": "{{colors.error.default.hex}}"
+  },
+  "warning": {
+    "fg": "{{colors.secondary.default.hex}}"
+  },
+  "border": {
+    "fg": "{{colors.outline_variant.default.hex}}"
+  },
+  "tabs": {
+    "active": {
+      "fg": "{{colors.primary.default.hex}}",
+      "bold": true
+    },
+    "inactive": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    }
+  },
+  "diff": {
+    "added": {
+      "bg": "{{colors.tertiary_container.default.hex}}"
+    },
+    "deleted": {
+      "bg": "{{colors.error_container.default.hex}}"
+    },
+    "modified": {
+      "bg": "{{colors.secondary_container.default.hex}}"
+    }
+  },
+  "syntax": {
+    "comment": {
+      "fg": "{{colors.outline.default.hex}}"
+    },
+    "string": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "keyword": {
+      "fg": "{{colors.primary.default.hex}}"
+    }
+  }
+}
