@@ -15,6 +15,10 @@
   "border": {
     "fg": "{{colors.outline_variant.default.hex}}"
   },
+  "statusBar": {
+    "fg": "{{colors.on_surface_variant.default.hex}}",
+    "bg": "{{colors.surface_container.default.hex}}"
+  },
   "tabs": {
     "active": {
       "fg": "{{colors.primary.default.hex}}",
@@ -22,6 +26,65 @@
     },
     "inactive": {
       "fg": "{{colors.on_surface_variant.default.hex}}"
+    }
+  },
+  "sidebar": {
+    "header": {
+      "fg": "{{colors.primary.default.hex}}",
+      "bold": true
+    },
+    "item": {
+      "fg": "{{colors.on_surface_variant.default.hex}}",
+      "bg": "{{colors.surface_container.default.hex}}"
+    },
+    "selected": {
+      "fg": "{{colors.on_secondary_container.default.hex}}",
+      "bg": "{{colors.secondary_container.default.hex}}"
+    }
+  },
+  "dialog": {
+    "input": {
+      "fg": "{{colors.on_surface.default.hex}}",
+      "bg": "{{colors.surface_container_high.default.hex}}"
+    },
+    "item": {
+      "fg": "{{colors.on_surface.default.hex}}",
+      "bg": "{{colors.surface_container.default.hex}}"
+    },
+    "selected": {
+      "fg": "{{colors.on_secondary_container.default.hex}}",
+      "bg": "{{colors.secondary_container.default.hex}}"
+    },
+    "muted": {
+      "fg": "{{colors.outline.default.hex}}"
+    }
+  },
+  "editor": {
+    "lineNumber": {
+      "fg": "{{colors.outline.default.hex}}"
+    },
+    "activeLine": {
+      "bg": "{{colors.surface_container.default.hex}}"
+    },
+    "selection": {
+      "bg": "{{colors.surface_container_highest.default.hex}}"
+    },
+    "searchMatch": {
+      "bg": "{{colors.secondary_container.default.hex}}"
+    },
+    "searchActive": {
+      "bg": "{{colors.tertiary_container.default.hex}}"
+    }
+  },
+  "menu": {
+    "item": {
+      "fg": "{{colors.on_surface.default.hex}}",
+      "bg": "{{colors.surface_container.default.hex}}"
+    },
+    "active": {
+      "fg": "{{colors.on_secondary_container.default.hex}}",
+      "bg": "{{colors.secondary_container.default.hex}}",
+      "bold": true
     }
   },
   "diff": {
@@ -35,6 +98,10 @@
       "bg": "{{colors.secondary_container.default.hex}}"
     }
   },
+  "scrollbar": {
+    "fg": "{{colors.outline.default.hex}}",
+    "bg": "{{colors.surface_container_high.default.hex}}"
+  },
   "syntax": {
     "comment": {
       "fg": "{{colors.outline.default.hex}}"
@@ -44,6 +111,290 @@
     },
     "keyword": {
       "fg": "{{colors.primary.default.hex}}"
+    },
+    "number": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "operator": {
+      "fg": "{{colors.on_surface.default.hex}}"
+    },
+    "function": {
+      "fg": "{{colors.secondary.default.hex}}"
+    },
+    "type": {
+      "fg": "{{colors.secondary.default.hex}}"
+    },
+    "builtin": {
+      "fg": "{{colors.secondary.default.hex}}"
+    },
+    "variable": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    },
+    "punctuation": {
+      "fg": "{{colors.on_surface.default.hex}}"
+    },
+    "tag": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "attribute": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    },
+    "regexp": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "heading": {
+      "fg": "{{colors.primary.default.hex}}",
+      "bold": true
+    },
+    "bold": {
+      "fg": "{{colors.primary.default.hex}}",
+      "bold": true
+    },
+    "italic": {
+      "fg": "{{colors.on_surface.default.hex}}",
+      "italic": true
+    },
+    "quote": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    },
+    "inserted": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "deleted": {
+      "fg": "{{colors.error.default.hex}}"
+    },
+    "invalid": {
+      "fg": "{{colors.error.default.hex}}"
+    },
+    "control": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "storage": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "constant": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "escape": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "parameter": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    },
+    "property": {
+      "fg": "{{colors.on_surface_variant.default.hex}}"
+    },
+    "self": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "namespace": {
+      "fg": "{{colors.secondary.default.hex}}"
+    },
+    "decorator": {
+      "fg": "{{colors.on_surface.default.hex}}"
+    },
+    "link": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "code": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "interpolation": {
+      "fg": "{{colors.primary.default.hex}}"
+    },
+    "selector": {
+      "fg": "{{colors.tertiary.default.hex}}"
+    },
+    "readonlyVariable": {
+      "fg": "{{colors.secondary.default.hex}}"
     }
-  }
+  },
+  "borders": {
+    "horizontal": "─",
+    "vertical": "│",
+    "topLeft": "┌",
+    "topRight": "┐",
+    "bottomLeft": "└",
+    "bottomRight": "┘",
+    "topTee": "┬",
+    "bottomTee": "┴",
+    "leftTee": "├",
+    "rightTee": "┤"
+  },
+  "tokenColors": [
+    {
+      "scope": "emphasis",
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": "strong",
+      "settings": {
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "{{colors.outline.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "constant.language",
+        "constant.character",
+        "constant.other.option",
+        "variable.language",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword",
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.wordlike",
+        "keyword.other.using",
+        "entity.name.tag",
+        "punctuation.definition.template-expression.begin",
+        "punctuation.definition.template-expression.end",
+        "punctuation.section.embedded",
+        "markup.heading",
+        "markup.bold",
+        "meta.preprocessor"
+      ],
+      "settings": {
+        "foreground": "{{colors.primary.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "keyword.other.unit",
+        "constant.character.escape",
+        "string",
+        "string.tag",
+        "string.value",
+        "markup.inline.raw",
+        "markup.inserted",
+        "support.constant.property-value",
+        "support.constant.color",
+        "constant.other.color.rgb-value",
+        "entity.name.tag.css",
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css",
+        "entity.other.attribute-name.pseudo-class",
+        "string.regexp",
+        "constant.regexp"
+      ],
+      "settings": {
+        "foreground": "{{colors.tertiary.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "entity.name.operator.custom-literal",
+        "support.class",
+        "support.type",
+        "entity.name.type",
+        "entity.name.namespace",
+        "entity.name.class",
+        "entity.name.scope-resolution",
+        "entity.other.inherited-class",
+        "entity.other.attribute",
+        "meta.type.cast.expr",
+        "meta.type.new.expr",
+        "support.constant.math",
+        "support.constant.dom",
+        "support.constant.json"
+      ],
+      "settings": {
+        "foreground": "{{colors.secondary.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "meta.definition.variable.name",
+        "support.variable",
+        "entity.name.variable",
+        "constant.other.placeholder",
+        "meta.object-literal.key",
+        "support.type.property-name",
+        "support.type.vendored.property-name",
+        "entity.other.attribute-name",
+        "meta.structure.dictionary.key.python"
+      ],
+      "settings": {
+        "foreground": "{{colors.on_surface_variant.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.constant",
+        "variable.other.enummember"
+      ],
+      "settings": {
+        "foreground": "{{colors.secondary.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "meta.embedded",
+        "meta.template.expression",
+        "storage.modifier.import.java",
+        "storage.modifier.package.java"
+      ],
+      "settings": {
+        "foreground": "{{colors.on_surface.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.tag",
+        "punctuation.definition.quote.begin.markdown",
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "settings": {
+        "foreground": "{{colors.outline.default.hex}}"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "{{colors.error.default.hex}}"
+      }
+    },
+    {
+      "scope": "markup.italic",
+      "settings": {
+        "foreground": "{{colors.primary.default.hex}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": "markup.underline",
+      "settings": {
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "scope": "markup.strikethrough",
+      "settings": {
+        "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "scope": "entity.name.label",
+      "settings": {
+        "foreground": "{{colors.on_surface.default.hex}}"
+      }
+    }
+  ]
 }
