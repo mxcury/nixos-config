@@ -96,6 +96,11 @@ wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "alacritty" ]
+  
+    [theme.templates.user.nvim]
+    input_path  = "$XDG_CONFIG_HOME/noctalia/templates/nvim.lua"
+    output_path = "$XDG_CONFIG_HOME/nvim/lua/matugen.lua"
+    post_hook   = "pkill -USR1 -x nvim || true"
 
 [wallpaper]
 directory = "/home/dev/Pictures/Wallpapers"

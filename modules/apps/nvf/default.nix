@@ -11,7 +11,7 @@
         inputs.nvf.homeModules.default
       ];
 
-      xdg.configFile."nvim/lua/matugen-template.lua".source = ./matugen-template.lua;
+      xdg.configFile."noctalia/templates/nvim.lua".source = ./matugen-template.lua;
       xdg.configFile."noctalia/user-templates.toml".source = ./user-templates.toml;
 
       programs.nvf = {

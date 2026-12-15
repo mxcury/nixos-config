@@ -2,6 +2,7 @@
   flake.nixosModules.common = { pkgs, lib, ... }: {
     imports = [
       self.nixosModules.greetd
+      self.nixosModules.displaylink
       self.nixosModules.homeManagerSetup
       self.nixosModules.steam
     ];
@@ -29,7 +30,7 @@
     ];
 
     networking.networkmanager.enable = true;
-
+    services.hardware.bolt.enable = true;
     services.printing.enable = true;
     services.udisks2.enable = true;
     services.pulseaudio.enable = false;
