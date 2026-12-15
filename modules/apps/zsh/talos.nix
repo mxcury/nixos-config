@@ -88,15 +88,16 @@
       # tmem - cluster members and their IPs, asked of the first control plane node
       tmem() { talosctl -n "$(_tcp | head -1)" get members; }
 
-      # tdash [n] - dashboard for control plane + worker n, or all nodes if omitted
+      # tdash [n|cp] - dashboard: all nodes if omitted, control plane only for cp,
+      #                or control plane + worker n
       tdash() {
         local nodes w
-        if [ -n "$1" ]; then
-          w=$(_tworker "$1") || return 1
-          nodes=$( { _tcp; echo "$w"; } | paste -sd, - )
-        else
-          nodes=$(_tnode all)
-        fi
+        case "$1" in
+          "" | all) nodes=$(_tnode all) ;;
+          cp) nodes=$(_tnode cp) ;;
+          *)  w=$(_tworker "$1") || return 1
+              nodes=$( { _tcp; echo "$w"; } | paste -sd, - ) ;;
+        esac
         talosctl dashboard -n "$nodes"
       }
     '';
