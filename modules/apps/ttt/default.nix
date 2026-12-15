@@ -15,6 +15,5 @@
       home.shellAliases = { vi = "ttt"; vim = "ttt"; };
 
       xdg.configFile."noctalia/templates/ttt.json".source = ./ttt-template.json;
-      xdg.configFile."noctalia/user-templates.toml".source = ./user-templates.toml;
     };
 }
