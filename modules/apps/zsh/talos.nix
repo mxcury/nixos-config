@@ -100,6 +100,16 @@
         esac
         talosctl dashboard -n "$nodes"
       }
+
+      # tshutdown - gracefully shut down workers, then the control plane
+      tshutdown() {
+        echo "Shutting down workers..."
+        talosctl -n "$(_tw | paste -sd, -)" shutdown || return 1
+        echo "Waiting 60s for workers to power off..."
+        sleep 60
+        echo "Shutting down control plane..."
+        talosctl -n "$(_tcp | head -1)" shutdown
+}
     '';
   };
 }
