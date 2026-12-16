@@ -3,10 +3,13 @@
     programs.spotify-player = {
       enable = true;
       settings = {
-        playback_format = "{status} {track} • {artists} {liked}\n{album} • {genres}";
+        theme = "default";
+        playback_window_position = "Top";
         device = {
-          audio_cache = true;
-          normalization = true;
+          name = "spotify-player";
+          device_type = "computer";
+          volume = 70;
+          autoplay = true;
         };
       };
     };
